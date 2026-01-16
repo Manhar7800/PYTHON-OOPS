@@ -1,0 +1,158 @@
+OOPS:OBJECT ORIENTED PROGRAMMING SYSTEM
+
+   OOPS stands in below pillers
+
+   1)class
+   2)object  
+   3)inheritance
+   4)encapsulation
+   5)polymorphism
+   6)Abstraction
+   7)Aggregation
+
+   ---------------------------------------
+1)class: class is a user difine data type
+          which is contain by similar and dis-similar element
+
+      class which is represent by class keyword.
+
+      syntax:
+
+      class <classname>:
+            data members
+            member functions
+
+2)object: object is an instance or variable of class
+
+      using of object we can accses properties of the class
+      object is blueprint of the class
+
+      one class can have multipale objects
+---------------------------------------------------------------
+
+inheritance:when one class derived properties of another class its called inheritance
+   
+     
+      inheritance provide reusability
+
+      using of inheritance we can reduce our code.
+
+      inheritance mainly use for save developement time and maintainance updation.
+
+
+thare are mainly 5 type of inheritance:
+
+1)single level
+2)multi-level inheritance
+3)multi-ple inheritance
+5)hybride inheritance
+
+1)single level:
+      
+
+        prent class (super class) (base class)
+            |
+            |
+       child class (sub class) (derived class)
+
+2)Multi-level:
+    
+        A  
+        |
+        B  
+        |
+        C   
+3)multi-ple inheritance:
+           
+           A      B
+           |      |
+      ------------------
+             c
+
+
+4)hireachical:
+
+         A   
+         |
+   ------------------
+   |                |
+   B                C
+
+
+5)hybride inheritance:
+
+    A  
+    |
+----------
+|        |
+B        C
+
+
+
+3)encapsulation: encapsulation which is behave like capsule
+
+
+   which contain different different data memmber in a single
+   entity its called encapsulation
+
+   encapsulation prevent data from outside the uses
+
+   which is provide getter and setter methods
+
+
+-----------------------------------------------------------------------------------
+
+
+polymorphism: poly means any and morphism forms
+
+
+  one named method has different different form its called.
+polymorphism
+
+   thare are 2 types of polymorphism
+
+   1)method overloading
+   2)method overriding 
+
+-> method overloading:
+
+  when class conain same name method its called method overloading
+
+
+  in python method overloading does not support
+
+->method overriding:
+
+  when parent class and child class both have same name method
+  its called method overriding.
+
+
+----------------------------------------------------------------------------------
+Abstraction: which is provide only few information not allocated background
+            information
+
+      using of Abstraction we can represent only functions declaration.
+
+      Abstraction which is conain only function declaration.
+
+
+Abstract class: A class which is conain one or msny method without functionality or
+                block of code.
+
+Abstract method: which is contain only declaration not body parent
+
+ABC: Abstract base class
+
+--------------------------------------------------------------------------------
+
+Aggregation:
+
+          inheritance provide us IS-A relationship
+
+          Aggregation provide us HAS-A relationship
+
+
+          Aggregation thare is no blod relation or in simple langvugw
+          we can say that one class object we can use in another class its called
+          Aggregation.
+       
